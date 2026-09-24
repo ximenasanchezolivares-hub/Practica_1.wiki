@@ -1,3 +1,5 @@
+
+
 Welcome to the Practica_1 wiki!
 [Prácrica-1_IIS (1).pdf](https://github.com/user-attachments/files/32593230/Pracrica-1_IIS.1.pdf)
 
@@ -8,3 +10,5 @@ Welcome to the Practica_1 wiki!
 [PSP 1 Plantilla de estimación de tamaño y tiempo.docx.pdf](https://github.com/user-attachments/files/32600192/PSP.1.Plantilla.de.estimacion.de.tamano.y.tiempo.docx.pdf)
 
 [PSP 0 Resumen del plan del proyecto (1).pdf](https://github.com/user-attachments/files/32600196/PSP.0.Resumen.del.plan.del.proyecto.1.pdf)
+
+[Diagrama.pdf](https://github.com/user-attachments/files/32609360/Diagrama.pdf)
